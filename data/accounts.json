@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "ownerName": "Акушевич Андрей Сергеевич",
+    "accountNumber": "BY01SAV0001",
+    "balance": 2000,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "ownerName": "Петрова Анна Сергеевна",
+    "accountNumber": "BY02CRD0002",
+    "balance": 0,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "ownerName": "Сидоров Пётр Петрович",
+    "accountNumber": "BY03DEP0003",
+    "balance": 5000,
+    "isActive": false
+  },
+  {
+    "id": 4,
+    "ownerName": "Морозова Елена Викторовна",
+    "accountNumber": "BY04DEP0004",
+    "balance": 12000,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "ownerName": "Кузнецов Андрей Игоревич",
+    "accountNumber": "BY05SAV0005",
+    "balance": 750,
+    "isActive": false
+  }
+]
