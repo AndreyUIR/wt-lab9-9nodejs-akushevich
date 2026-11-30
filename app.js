@@ -44,7 +44,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, {
       "Content-Type": "text/plain; charset=utf-8"
     });
-    res.end("Сервер Node.js работает!");
+    res.end("Сервер Node.js работает! Версия 2.0");
     return;
   }
 
