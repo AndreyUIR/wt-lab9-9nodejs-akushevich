@@ -1,27 +1,15 @@
-const fs = require("fs");
-const path = require("path");
-const {
-  getAccountCount,
-  getTotalBalance
-} = require("./utils");
+const http = require("http");
 
-console.log("Node.js работает!");
+const server = http.createServer((req, res) => {
+  res.writeHead(200, {
+    "Content-Type": "text/plain; charset=utf-8"
+  });
 
-const data = fs.readFileSync(
-  path.join(__dirname, "data", "accounts.json"),
-  "utf-8"
-);
+  res.end("Сервер Node.js работает!");
+});
 
-const accounts = JSON.parse(data);
+const port = process.env.PORT || 3000;
 
-console.log(accounts);
-
-console.log(
-  "Количество счетов:",
-  getAccountCount(accounts)
-);
-
-console.log(
-  "Общий баланс:",
-  getTotalBalance(accounts)
-);
+server.listen(port, "0.0.0.0", () => {
+  console.log(`Сервер запущен на порту ${port}`);
+});
