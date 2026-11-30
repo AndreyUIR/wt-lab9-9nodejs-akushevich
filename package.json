@@ -1,0 +1,16 @@
+{
+  "name": "wt-lab9-9nodejs-akushevich",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 9: основы Node.js, HTTP-сервер без Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [],
+  "author": "Акушевич Андрей Сергеевич",
+  "license": "ISC",
+  "type": "commonjs"
+}
